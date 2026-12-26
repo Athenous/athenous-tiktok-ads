@@ -1,4 +1,4 @@
-# Athenous for TikTok Ads
+# TikTok Ads Optimizer - Athenous
 
 TikTok ads: account review, hook and hold rate, creative refresh, results drop and creator ads plan. Paste your exports and get a short answer first, then the evidence behind it. No account is needed.
 
