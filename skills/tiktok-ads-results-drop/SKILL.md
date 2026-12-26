@@ -17,7 +17,7 @@ description: "Explains a fall in TikTok Ads results by separating tracking, cost
 
 1. Compare equal periods with the same weekdays, without the last two days.
 2. Check real orders. If they did not fall, look at the pixel or Events API.
-3. Split the change: CPM, hook rate, click rate, conversion after the click.
+3. CPA equals CPM divided by 1,000, by the click rate and by the conversion rate after the click. Compute the three for both periods and find the largest relative change. Then use the hook rate to explain a fall in clicks.
 4. Hook and click rate down on older videos: creative wear.
 5. CPM up everywhere: season or competition.
 6. Conversion after the click down: page, price, stock or tracking.
