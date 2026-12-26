@@ -1,0 +1,16 @@
+{
+  "name": "athenous-tiktok-ads",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "TikTok ads: account review, hook and hold rate, creative refresh, results drop and creator ads plan."
+  },
+  "plugins": [
+    {
+      "name": "athenous-tiktok-ads",
+      "source": "./",
+      "description": "TikTok ads: account review, hook and hold rate, creative refresh, results drop and creator ads plan. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by TikTok."
+    }
+  ]
+}
